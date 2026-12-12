@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Cross Factory"
+  short_description: "把教学素材做成可编辑课件、录屏引导、配音视频与章节练习"
+  default_prompt: "使用 $ai-cross-factory 把我的课程材料整理成学生课件和讲师录屏引导，先验证一个样例。"
