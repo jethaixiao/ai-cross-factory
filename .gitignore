@@ -5,3 +5,8 @@ __pycache__/
 *.wav
 *.mp3
 .env
+
+*.egg-info/
+build/
+dist/
+.ruff_cache/
